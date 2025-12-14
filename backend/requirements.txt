@@ -1,0 +1,8 @@
+flask
+flask-cors
+mecab-python3
+unidic-lite
+scikit-learn
+numpy
+pandas
+gunicorn
